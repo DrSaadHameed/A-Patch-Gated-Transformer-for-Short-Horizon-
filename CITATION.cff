@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software after author validation."
+title: "A Patch-Gated Transformer for Short-Horizon Photoplethysmogram Forecasting from Clinical Bedside Monitoring Data"
+authors:
+  - family-names: Abid
+    given-names: Saad Hameed
+  - family-names: Al-Azzawi
+    given-names: May Kamil
+version: 0.1.0
+repository-code: https://github.com/DrSaadHameed/A-Patch-Gated-Transformer-for-Short-Horizon-
